@@ -2,7 +2,6 @@
 
 **An AI-powered fitness coaching application that analyzes exercise movements in real time, tracks repetitions, evaluates posture, and provides feedback to help users improve their workout form.**
 
-\<p align="center">   \<img src="frontend/src/assets/hero.png" alt="FORMFLOW" width="700"/> \</p>
 
 ## Overview
 
