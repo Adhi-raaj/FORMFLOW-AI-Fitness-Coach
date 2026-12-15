@@ -1,0 +1,1236 @@
+.camera-section {
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 20px;
+    color: #26352f;
+}
+
+.camera-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.camera-header h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.camera-header p {
+    color: #78847d;
+    margin-bottom: 0;
+}
+
+.status {
+    color: #a66b36;
+    background: #fff1df;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.status.active {
+    color: #347653;
+    background: #e5f5eb;
+}
+
+.camera-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #202a26;
+    border-radius: 14px;
+}
+
+.camera-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scaleX(-1);
+}
+
+.camera-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+}
+
+.camera-placeholder span {
+    font-size: 40px;
+}
+
+.camera-placeholder p {
+    color: #ffffff;
+}
+
+.camera-controls {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.camera-controls button {
+    border: none;
+    border-radius: 10px;
+    padding: 12px 28px;
+    background: #c96a4b;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.camera-controls .stop-button {
+    background: #a94442;
+}
+
+.camera-error {
+    color: #b42318;
+    font-size: 14px;
+}
+.pose-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transform: scaleX(-1);
+    pointer-events: none;
+}
+
+.capture-canvas {
+    display: none;
+}
+
+.pose-information {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.pose-information>div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px;
+    background: #f5f6f2;
+    border-radius: 12px;
+}
+
+.pose-information span {
+    font-size: 12px;
+    color: #78847d;
+}
+
+.pose-information strong {
+    font-size: 15px;
+    color: #26352f;
+}
+
+@media (max-width: 550px) {
+    .pose-information {
+        grid-template-columns: 1fr;
+    }
+}
+/* FORMFLOW - Live squat analysis */
+
+.squat-dashboard {
+    margin-top: 24px;
+    padding: 24px;
+    border: 1px solid #e8e8df;
+    border-radius: 18px;
+    background: #fffefa;
+    color: #30382f;
+}
+
+.squat-dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.squat-eyebrow {
+    color: #82917c;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.squat-dashboard-header h3 {
+    margin: 5px 0 0;
+    font-size: 21px;
+}
+
+.squat-live-indicator {
+    padding: 6px 12px;
+    border-radius: 30px;
+    background: #edf4e9;
+    color: #587b4d;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.squat-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.squat-stat {
+    padding: 20px;
+    border-radius: 14px;
+    background: #f5f5ee;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.squat-stat span,
+.squat-angle-card span {
+    color: #7d8478;
+    font-size: 13px;
+}
+
+.squat-stat strong {
+    font-size: 25px;
+    font-weight: 650;
+}
+
+.rep-stat strong {
+    font-size: 42px;
+    color: #6b8961;
+}
+
+.squat-angle-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 14px;
+}
+
+.squat-angle-card {
+    padding: 17px;
+    border: 1px solid #ecece4;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.squat-angle-card strong {
+    font-size: 25px;
+}
+
+.squat-angle-card small {
+    color: #899083;
+    font-size: 12px;
+}
+
+.squat-feedback {
+    margin-top: 16px;
+    padding: 16px;
+    background: #f3f5ed;
+    border-radius: 12px;
+}
+
+.squat-feedback span {
+    color: #82917c;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.squat-feedback p {
+    margin: 8px 0 0;
+    font-size: 14px;
+}
+
+.squat-warning {
+    margin-top: 12px;
+    color: #a56b38;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .squat-dashboard {
+        padding: 16px;
+    }
+
+    .squat-stats,
+    .squat-angle-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Personalized squat calibration */
+.calibration-panel {
+    margin-top: 20px;
+    padding: 24px;
+    border: 1px solid #e8e8df;
+    border-radius: 18px;
+    background: #fffefa;
+    color: #30382f;
+}
+
+.calibration-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.calibration-header h3 {
+    margin: 6px 0;
+    font-size: 21px;
+}
+
+.calibration-header p {
+    margin: 0;
+    color: #78847d;
+    font-size: 13px;
+}
+
+.calibration-badge {
+    flex-shrink: 0;
+    padding: 7px 11px;
+    border-radius: 20px;
+    background: #f1f2ed;
+    color: #687267;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.calibration-badge.calibrating {
+    background: #fff1df;
+    color: #a66b36;
+}
+
+.calibration-badge.completed {
+    background: #e5f5eb;
+    color: #347653;
+}
+
+.calibration-badge.cancelled {
+    background: #f1f2ed;
+    color: #687267;
+}
+
+.calibration-progress-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-top: 22px;
+}
+
+.calibration-progress-row strong {
+    color: #6b8961;
+    font-size: 27px;
+}
+
+.calibration-progress-row span {
+    color: #78847d;
+    font-size: 13px;
+}
+
+.calibration-progress-track {
+    height: 9px;
+    margin-top: 9px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #e9ece4;
+}
+
+.calibration-progress-fill {
+    height: 100%;
+    border-radius: inherit;
+    background: #75966c;
+    transition: width 180ms ease;
+}
+
+.calibration-instruction {
+    margin: 16px 0;
+    color: #59645a;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.calibration-result {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 16px 0;
+}
+
+.calibration-result > div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 13px;
+    border-radius: 12px;
+    background: #f3f5ed;
+}
+
+.calibration-result span {
+    color: #78847d;
+    font-size: 11px;
+}
+
+.calibration-result strong {
+    color: #526e49;
+    font-size: 20px;
+}
+
+.calibration-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.calibration-actions button {
+    border: 0;
+    border-radius: 10px;
+    padding: 11px 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.calibration-start-button {
+    background: #6f8e64;
+    color: #fff;
+}
+
+.calibration-cancel-button {
+    background: #f1f2ed;
+    color: #59645a;
+}
+
+.calibration-actions button:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+}
+
+.calibration-hint {
+    margin: 12px 0 0;
+    color: #899083;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .calibration-panel {
+        padding: 16px;
+    }
+
+    .calibration-result {
+        grid-template-columns: 1fr;
+    }
+
+    .calibration-header {
+        flex-direction: column;
+    }
+}
+/* FORMFLOW rule-based coaching card */
+.form-coaching-card {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 14px;
+    padding: 16px 18px;
+    border: 1px solid rgba(110, 130, 115, 0.2);
+    border-radius: 14px;
+    background: #f4f7f1;
+    color: #26372d;
+}
+
+.form-coaching-card .form-coaching-eyebrow {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #718477;
+}
+
+.form-coaching-card strong {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.form-coaching-card p {
+    margin: 0;
+    color: #526257;
+    line-height: 1.5;
+}
+
+.form-coaching-card small {
+    color: #718477;
+    font-size: 0.75rem;
+}
+
+.form-coaching-card.guidance {
+    background: #fff6e9;
+    border-color: #f0d9b7;
+}
+
+.form-coaching-card.guidance .form-coaching-eyebrow {
+    color: #a66c32;
+}
+
+.form-coaching-card.info {
+    background: #f0f4f8;
+    border-color: #d8e2ec;
+}
+
+.form-coaching-card.positive {
+    background: #eff7f0;
+    border-color: #d5e8d7;
+}
+
+/* FORMFLOW rule-based coaching card */
+.form-coaching-card {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 14px;
+    padding: 16px 18px;
+    border: 1px solid rgba(110, 130, 115, 0.2);
+    border-radius: 14px;
+    background: #f4f7f1;
+    color: #26372d;
+}
+
+.form-coaching-card .form-coaching-eyebrow {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #718477;
+}
+
+.form-coaching-card strong {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.form-coaching-card p {
+    margin: 0;
+    color: #526257;
+    line-height: 1.5;
+}
+
+.form-coaching-card small {
+    color: #718477;
+    font-size: 0.75rem;
+}
+
+.form-coaching-card.guidance {
+    background: #fff6e9;
+    border-color: #f0d9b7;
+}
+
+.form-coaching-card.guidance .form-coaching-eyebrow {
+    color: #a66c32;
+}
+
+.form-coaching-card.info {
+    background: #f0f4f8;
+    border-color: #d8e2ec;
+}
+
+.form-coaching-card.positive {
+    background: #eff7f0;
+    border-color: #d5e8d7;
+}
+/* Latest completed squat repetition summary */
+.rep-summary-card {
+    margin-top: 14px;
+    padding: 16px 18px;
+    border: 1px solid #e6e8df;
+    border-radius: 14px;
+    background: #fbfcf8;
+    color: #29372e;
+}
+
+.rep-summary-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.rep-summary-heading>strong {
+    font-size: 0.9rem;
+}
+
+.rep-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.rep-summary-grid>div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 11px;
+    border-radius: 10px;
+    background: #f0f3ec;
+}
+
+.rep-summary-grid span {
+    color: #718075;
+    font-size: 0.75rem;
+}
+
+.rep-summary-grid strong {
+    color: #29372e;
+    font-size: 1.05rem;
+}
+
+.rep-summary-card>p {
+    margin: 12px 0 0;
+    color: #7b857d;
+    font-size: 0.72rem;
+    line-height: 1.45;
+}
+
+@media (max-width: 520px) {
+    .rep-summary-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Persistent coaching and repetition review */
+.form-coaching-card {
+    min-height: 112px;
+    justify-content: center;
+}
+
+.form-coaching-card p {
+    max-width: 72ch;
+    font-size: 15px;
+}
+
+.live-status-card {
+    min-height: 76px;
+}
+
+.rep-summary-card,
+.rep-history-card {
+    scroll-margin-top: 20px;
+}
+
+.rep-summary-card {
+    border-left: 4px solid #75966c;
+}
+
+.rep-history-card {
+    margin-top: 14px;
+    padding: 16px 18px;
+    border: 1px solid #e6e8df;
+    border-radius: 14px;
+    background: #fffefa;
+}
+
+.rep-history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.rep-history-row {
+    display: grid;
+    grid-template-columns: 0.8fr 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+    padding: 11px 12px;
+    border-radius: 10px;
+    background: #f3f5ed;
+    font-size: 13px;
+}
+
+.rep-history-row strong {
+    color: #526e49;
+}
+
+.rep-history-row span {
+    color: #59645a;
+}
+
+@media (max-width: 600px) {
+    .rep-history-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+}
+
+/* Desktop-first FORMFLOW workout workspace */
+:root {
+    color-scheme: light;
+}
+
+.app-shell {
+    width: min(100% - 48px, 1600px);
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 18px 0 32px;
+    color: #26352f;
+}
+
+.app-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 0 0 16px;
+}
+
+.app-header h1 {
+    margin: 0;
+    color: #26352f;
+    font-size: clamp(25px, 2.2vw, 34px);
+    letter-spacing: -0.045em;
+    line-height: 1.05;
+}
+
+.app-eyebrow {
+    margin: 0 0 5px;
+    color: #84917f;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+}
+
+.app-subtitle {
+    margin: 4px 0 0;
+    color: #77847b;
+    font-size: 13px;
+}
+
+.app-header-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 13px;
+    border: 1px solid #e7eae2;
+    border-radius: 999px;
+    background: #fffefa;
+    color: #68766b;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.app-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #91a77f;
+}
+
+.camera-section {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 0;
+    background: transparent;
+}
+
+.workout-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(390px, 0.88fr);
+    align-items: start;
+    gap: 18px;
+}
+
+.workout-camera-column,
+.workout-side-column {
+    min-width: 0;
+}
+
+.workout-camera-column {
+    padding: 18px;
+    border: 1px solid #e9ebe4;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 5px 24px rgba(38, 53, 47, 0.035);
+}
+
+.workout-side-column .squat-dashboard {
+    margin: 0;
+    padding: 18px;
+}
+
+.camera-header {
+    margin-bottom: 14px;
+}
+
+.camera-header h2 {
+    font-size: 19px;
+}
+
+.camera-header p {
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+.camera-container {
+    aspect-ratio: 4 / 3;
+    max-height: min(54vh, 560px);
+}
+
+.pose-information {
+    margin-top: 12px;
+    gap: 8px;
+}
+
+.pose-information > div {
+    padding: 10px 12px;
+    gap: 4px;
+}
+
+.pose-information span {
+    font-size: 10px;
+}
+
+.pose-information strong {
+    font-size: 12px;
+}
+
+.camera-controls {
+    margin-top: 12px;
+}
+
+.camera-controls button {
+    padding: 11px 22px;
+}
+
+.workout-side-column .squat-dashboard-header {
+    margin-bottom: 14px;
+}
+
+.workout-side-column .squat-dashboard-header h3 {
+    font-size: 18px;
+}
+
+.workout-side-column .squat-stats {
+    gap: 9px;
+}
+
+.workout-side-column .squat-stat {
+    padding: 13px;
+    gap: 5px;
+}
+
+.workout-side-column .squat-stat strong {
+    font-size: 21px;
+}
+
+.workout-side-column .rep-stat strong {
+    font-size: 34px;
+}
+
+.workout-side-column .squat-angle-grid {
+    gap: 9px;
+    margin-top: 9px;
+}
+
+.workout-side-column .squat-angle-card {
+    padding: 12px;
+    gap: 5px;
+}
+
+.workout-side-column .squat-angle-card strong {
+    font-size: 21px;
+}
+
+.workout-side-column .squat-angle-card span,
+.workout-side-column .squat-stat span {
+    font-size: 11px;
+}
+
+.workout-side-column .squat-angle-card small {
+    font-size: 10px;
+}
+
+.workout-side-column .squat-feedback {
+    margin-top: 10px;
+    padding: 12px;
+}
+
+.workout-side-column .squat-feedback p {
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+.workout-side-column .form-coaching-card {
+    min-height: 0;
+    margin-top: 10px;
+    padding: 13px 14px;
+    gap: 5px;
+}
+
+.workout-side-column .form-coaching-card strong {
+    font-size: 14px;
+}
+
+.workout-side-column .form-coaching-card p {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.workout-side-column .form-coaching-card small {
+    font-size: 10px;
+}
+
+.workout-side-column .rep-summary-card,
+.workout-side-column .rep-history-card {
+    margin-top: 10px;
+    padding: 12px 14px;
+}
+
+.workout-side-column .rep-summary-heading {
+    margin-bottom: 9px;
+}
+
+.workout-side-column .rep-summary-grid {
+    gap: 7px;
+}
+
+.workout-side-column .rep-summary-grid > div {
+    padding: 8px;
+    gap: 3px;
+}
+
+.workout-side-column .rep-summary-grid span {
+    font-size: 10px;
+}
+
+.workout-side-column .rep-summary-grid strong {
+    font-size: 14px;
+}
+
+.workout-side-column .rep-summary-card > p {
+    margin-top: 8px;
+    font-size: 10px;
+}
+
+.workout-side-column .rep-history-list {
+    gap: 5px;
+}
+
+.workout-side-column .rep-history-row {
+    padding: 8px;
+    font-size: 11px;
+}
+
+.calibration-panel {
+    margin-top: 16px;
+    padding: 18px 20px;
+}
+
+.calibration-header h3 {
+    font-size: 18px;
+}
+
+.calibration-progress-row {
+    margin-top: 14px;
+}
+
+@media (min-width: 1500px) {
+    .workout-layout {
+        grid-template-columns: minmax(0, 1.18fr) minmax(440px, 0.82fr);
+        gap: 22px;
+    }
+}
+
+@media (max-width: 1050px) {
+    .app-shell {
+        width: min(100% - 32px, 900px);
+    }
+
+    .workout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .camera-container {
+        max-height: none;
+        aspect-ratio: 16 / 9;
+    }
+
+    .workout-side-column .squat-dashboard {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .app-shell {
+        width: min(100% - 20px, 560px);
+        padding-top: 12px;
+    }
+
+    .app-header {
+        align-items: flex-start;
+    }
+
+    .app-header-status {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+    .workout-camera-column {
+        padding: 12px;
+    }
+
+    .camera-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pose-information {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .calibration-panel {
+        padding: 15px;
+    }
+}
+
+/* Exercise selection */
+.exercise-selector-section {
+    margin: 0 0 18px;
+    padding: 20px 22px;
+    border: 1px solid #e9ebe4;
+    border-radius: 18px;
+    background: #fffefa;
+    box-shadow: 0 5px 24px rgba(38, 53, 47, 0.025);
+}
+
+.exercise-selector-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.exercise-selector-heading h2 {
+    margin: 5px 0 4px;
+    color: #26352f;
+    font-size: 20px;
+    letter-spacing: -0.025em;
+}
+
+.exercise-selector-heading p {
+    margin: 0;
+    color: #78847d;
+    font-size: 12px;
+}
+
+.exercise-count {
+    flex-shrink: 0;
+    padding: 7px 11px;
+    border-radius: 999px;
+    background: #edf4e9;
+    color: #587b4d;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.exercise-selector-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.exercise-option {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #e8ebe3;
+    border-radius: 13px;
+    background: #fff;
+    color: #26352f;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
+}
+
+.exercise-option:not(:disabled):hover {
+    border-color: #a9b99f;
+    transform: translateY(-1px);
+}
+
+.exercise-option.selected {
+    border-color: #78956e;
+    background: #f2f6ef;
+    box-shadow: inset 0 0 0 1px rgba(120, 149, 110, 0.12);
+}
+
+.exercise-option.unavailable {
+    background: #f8f8f5;
+    color: #899188;
+    cursor: not-allowed;
+    opacity: 0.78;
+}
+
+.exercise-option-icon {
+    display: grid;
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    place-items: center;
+    border-radius: 11px;
+    background: #f5eee4;
+    color: #a66c42;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.exercise-option.selected .exercise-option-icon {
+    background: #e3eddf;
+    color: #587b4d;
+}
+
+.exercise-option-copy {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.exercise-option-copy strong {
+    overflow: hidden;
+    font-size: 13px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.exercise-option-copy small {
+    color: #849087;
+    font-size: 10px;
+}
+
+.exercise-option-status {
+    flex-shrink: 0;
+    padding: 5px 7px;
+    border-radius: 999px;
+    font-size: 9px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.exercise-option-status.available {
+    background: #edf4e9;
+    color: #587b4d;
+}
+
+.exercise-option-status.planned {
+    background: #f0f1ed;
+    color: #7c857b;
+}
+
+.exercise-selection-message {
+    margin: 12px 0 0;
+    color: #718477;
+    font-size: 11px;
+}
+
+@media (max-width: 900px) {
+    .exercise-selector-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .exercise-selector-section {
+        padding: 15px;
+    }
+
+    .exercise-selector-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .exercise-option {
+        padding: 12px;
+    }
+}
+
+
+/* Forearm plank tracking dashboard */
+.plank-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    margin-bottom: 14px;
+}
+
+.plank-stat {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 5px;
+    padding: 13px;
+    border: 1px solid #e8ebe3;
+    border-radius: 13px;
+    background: #f8f9f5;
+}
+
+.plank-stat span {
+    color: #7d8478;
+    font-size: 11px;
+}
+
+.plank-stat strong {
+    color: #34483a;
+    font-size: clamp(20px, 2vw, 27px);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.plank-stat small {
+    color: #89938a;
+    font-size: 10px;
+    line-height: 1.35;
+}
+
+.plank-primary-stat {
+    border-color: #dce8d7;
+    background: #f0f5ed;
+}
+
+.plank-primary-stat strong {
+    color: #587b4d;
+    font-size: clamp(26px, 2.5vw, 34px);
+}
+
+.plank-alignment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    margin-top: 9px;
+}
+
+@media (max-width: 520px) {
+    .plank-stats-grid,
+    .plank-alignment-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .plank-stat {
+        padding: 10px;
+    }
+}
