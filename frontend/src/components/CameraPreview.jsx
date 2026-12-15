@@ -2,7 +2,8 @@
 import { useEffect, useRef, useState } from "react";
 import "./CameraPreview.css";
 
-const WS_URL = "ws://127.0.0.1:8000/ws/pose";
+const WS_URL =
+  import.meta.env.VITE_WS_URL || "ws://127.0.0.1:8000/ws/pose";
 
 const CONNECTIONS = [
   [0, 1], [1, 2], [2, 3], [3, 7],
